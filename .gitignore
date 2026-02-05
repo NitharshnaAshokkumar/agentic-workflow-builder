@@ -1,0 +1,17 @@
+# node modules
+node_modules/
+
+# environment files
+.env
+backend/.env
+frontend/.env
+
+# prisma database
+backend/prisma/dev.db
+
+# build outputs
+dist/
+build/
+
+# logs
+*.log
